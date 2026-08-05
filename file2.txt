@@ -1,0 +1,19 @@
+git init
+git add .
+git commit-m "firstchange"
+git status
+git log
+git config --global --list
+git config --global  user.name "gansilin"//
+git config --global  user.email "gansilin.27ec@licet.ac.in"//
+git config --global --unset user.name ""//to change it in our username
+git config --global --unset user.email "" //to change it in our username
+git remote and origin //link we created in new repository paste it
+git push origin master 
+git branch -m main
+git switch -m feature1
+git branch
+git add .
+git commit -m "secondchange"
+git push origin main
+
